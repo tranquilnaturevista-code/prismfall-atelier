@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover-colour-chain-combat.jpg", "query": "?shot=combat&seed=prismfall" },
+  { "name": "2-branching-map-to-boss.jpg", "query": "?shot=map&seed=prismfall" },
+  { "name": "3-card-reward-and-relic.jpg", "query": "?shot=reward&seed=prismfall" },
+  { "name": "4-gilded-shop.jpg", "query": "?shot=shop&seed=prismfall" }
+]
